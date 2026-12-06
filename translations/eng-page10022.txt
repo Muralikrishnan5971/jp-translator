@@ -1,0 +1,106 @@
+Chapter 64 – Are Vitamin Supplements Necessary?
+Page 85 | ビタミン剤は必要か
+1. The need for vitamin supplementation in newborns
+Newborn babies may have insufficient vitamin reserves. Therefore, vitamins began to be administered from an early age as a preventive measure against deficiencies.
+
+Premature babies have particularly limited vitamin reserves because they have spent a shorter period inside the mother's womb. Consequently, vitamin supplementation must begin earlier.
+
+The author's conclusion is that, regardless of whether a baby is:
+- Full-term or premature
+- Breastfed or formula-fed
+It is safer to administer a multivitamin preparation once a day after the baby reaches 15 days of age.
+
+The reasons for this recommendation are explained below.
+2. Vitamin D – Prevention of rickets
+There is a disease called rickets, in which the development of bones is impaired. It is widely known that this disease results from vitamin D deficiency.
+
+When exposed to ultraviolet radiation, human skin produces vitamin D.
+
+However, babies are not normally exposed to direct sunlight during approximately the first month after birth.
+
+For this reason, the author recommends the following:
+Category	Author's recommendation
+Normal newborn	Begin vitamin D supplementation after three weeks
+Daily dosage	400 international units (IU)
+Premature babies weighing around 2 kg	Begin supplementation at approximately two weeks
+
+Premature babies require earlier supplementation because their vitamin reserves are smaller.
+3. Vitamin C – Prevention of scurvy
+There is a disease called scurvy, which causes bleeding in various parts of the body.
+
+When the baby's legs are touched, the baby may cry out because of severe pain.
+
+This disease results from a deficiency of vitamin C, which is present in fresh fruits.
+
+In breastfed babies, vitamin C deficiency is unlikely to occur unless the mother consumes virtually no fruit.
+
+When powdered milk is used, however, some vitamin C is destroyed by the hot water used during preparation.
+
+The author considers this unavoidable because strict hygienic precautions are necessary when preparing milk.
+
+To compensate for this loss, the author recommends vitamin C supplementation beginning two to three weeks after birth.
+
+The recommended historical dosage is:
+Nutrient	Quantity
+Vitamin C	25 mg per day
+Equivalent mandarin orange juice	Approximately 50 ml
+
+4. Vitamin A – Protection of eyesight
+When vitamin A is deficient, the cornea of the eye becomes dry.
+
+In severe cases, this condition can lead to blindness.
+
+Vitamin A is relatively resistant to heat. Therefore, a considerable amount remains in milk even after heat sterilisation.
+
+Breast milk also contains substantial quantities of vitamin A.
+
+According to the book, approximately 100 ml of breast milk contains 200–500 IU of vitamin A.
+
+Consequently, additional vitamin A may not be necessary.
+
+However, if it is administered as a preventive measure, the author considers 1,500–2,000 IU per day sufficient.
+5. Vitamin B1 – Prevention of beriberi
+It is well known that vitamin B1 deficiency causes a disease called beriberi (脚気 – Kakke).
+
+According to the author, a baby requires approximately 0.5 mg of vitamin B1 per day.
+
+If the mother dislikes foods such as wheat, udon noodles and bread, and consumes predominantly polished white rice without sufficient accompanying dishes, her diet may become deficient in vitamin B1.
+
+Similarly, if her diet consists mainly of instant foods, the vitamin B1 content of her breast milk may decrease.
+
+As a consequence, the baby may develop beriberi.
+
+Therefore, breastfeeding mothers who prefer white rice should occasionally consume bread and noodles as well.
+
+Since it is difficult to determine precisely how much vitamin B1 is present in the mother's diet, the author recommends administering approximately 0.5 mg of vitamin B1 daily to the baby as a preventive measure.
+6. Administration of multivitamin preparations
+To prevent the various vitamin deficiencies described above, appropriate precautions are necessary.
+
+Cod liver oil may be too irritating for very young babies, while fruit juice may cause diarrhoea.
+
+Therefore, the author recommends using a liquid multivitamin preparation instead.
+
+It can be administered once a day, at any convenient time, using a dropper to place the liquid directly into the baby's mouth.
+
+Commercial multivitamin preparations contain vitamins A, D, C and B1, along with the daily requirements of several other vitamins.
+
+The discussion continues on the following page.
+
+Summary of vitamin requirements mentioned in the book
+Vitamin	Historical daily dosage	Deficiency disease
+Vitamin A	1,500–2,000 IU	Corneal dryness and blindness
+Vitamin D	400 IU	Rickets
+Vitamin C	25 mg	Scurvy
+Vitamin B1	0.5 mg	Beriberi
+
+Modern medical clarification
+The nutritional principles described in this chapter remain relevant, but several supplementation practices are outdated.
+- Vitamin D: 400 IU daily is commonly recommended for breastfed and partially breastfed infants, beginning shortly after birth.
+- Vitamin C: Healthy infants generally receive sufficient vitamin C through breast milk or properly prepared infant formula.
+- Vitamin A: Routine supplementation of newborns is not generally recommended. Excessive vitamin A can cause toxicity.
+- Vitamin B1: Adequate maternal nutrition is important for preventing infantile beriberi.
+- Fruit juice: Orange juice should not be given to newborns. Fruit juice is generally not recommended before 12 months of age.
+- Multivitamins: Routine multivitamin supplementation is not necessary for every healthy newborn.
+- Premature babies: Vitamin and mineral supplementation should be determined individually by a neonatologist.
+- Vitamin K: Although not discussed on this page, vitamin K prophylaxis at birth is an important modern practice for preventing vitamin K deficiency bleeding.
+Central message of the author: Preventing vitamin deficiencies during early infancy is important because newborns have limited nutritional reserves and depend entirely on breast milk or formula for their nutritional requirements.
